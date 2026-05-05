@@ -1,0 +1,247 @@
+/* 背景與文字 */
+body {
+    background-color: #fdf8f2;
+    color: #3d2b1a;
+    font-size: 16px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 36px;
+    margin-left: 20px;
+}
+
+h2 {
+    color: #7a4f2d;
+    font-size: 28px;
+    margin-left: 20px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #c8651a;
+}
+
+h3 {
+    color: #7a4f2d;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #5a3e28;
+    margin-left: 20px;
+}
+
+a {
+    color: #c8651a;
+}
+
+.center {
+    text-align: center;
+}
+
+/* 頁首 header */
+header {
+    background-color: #7a4f2d;
+    padding: 20px;
+}
+
+header p {
+    color: #e0c9a8;
+    margin-left: 20px;
+}
+
+nav {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fef3e2;
+    text-decoration: none;
+    margin-right: 12px;
+    border: 1px solid #e0c9a8;
+    padding: 4px 12px;
+    border-radius: 16px;
+}
+
+/* 主視覺區 */
+#hero {
+    background-color: #fef3e2;
+    padding: 40px 20px;
+    border-bottom: 3px solid #e8894a;
+    text-align: center;
+}
+
+#hero h2 {
+    font-size: 40px;
+    color: #7a4f2d;
+    margin-left: 0;
+    margin-bottom: 16px;
+}
+
+#hero p {
+    margin-left: 0;
+    margin-bottom: 20px;
+}
+
+#hero img {
+    width: 480px;
+    height: auto;
+    margin-bottom: 20px;
+    border: 3px solid #e8894a;
+    border-radius: 12px;
+}
+
+.btn {
+    background-color: #c8651a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* section 區塊 */
+section {
+    padding: 40px 20px;
+}
+
+#about {
+    background-color: #ffffff;
+}
+
+#activities {
+    background-color: #fef3e2;
+}
+
+#join {
+    background-color: #ffffff;
+}
+
+#course-list {
+    background-color: #fef3e2;
+}
+
+#info {
+    background-color: #ffffff;
+}
+
+#contact {
+    background-color: #fef3e2;
+}
+
+/* 三張資訊卡片 */
+#cards {
+    background-color: #d4e8cb;
+    padding: 40px 20px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #c8651a;
+    border-radius: 12px;
+    padding: 20px;
+    flex: 1;
+}
+
+.card img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 12px;
+    border: 1px solid #e8894a;
+    border-radius: 8px;
+}
+
+.card p {
+    margin-left: 0;
+    margin-bottom: 12px;
+}
+
+/* 清單 */
+ul {
+    margin-left: 40px;
+    margin-top: 12px;
+}
+
+li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e8d8c4;
+}
+
+/* 表格 */
+table {
+    border-collapse: collapse;
+    margin-left: 20px;
+    margin-top: 16px;
+    width: 600px;
+}
+
+th {
+    background-color: #7a4f2d;
+    color: #fef3e2;
+    padding: 10px 16px;
+    text-align: left;
+    border: 1px solid #c8651a;
+}
+
+td {
+    padding: 10px 16px;
+    border: 1px solid #d4b896;
+    background-color: #ffffff;
+}
+
+/* 表單 */
+form {
+    margin-left: 20px;
+    margin-top: 16px;
+}
+
+label {
+    color: #7a4f2d;
+    font-size: 15px;
+}
+
+input {
+    padding: 8px 12px;
+    border: 2px solid #d4b896;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+select {
+    padding: 8px 12px;
+    border: 2px solid #d4b896;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+textarea {
+    padding: 8px 12px;
+    border: 2px solid #d4b896;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+/* 頁尾 footer */
+footer {
+    background-color: #7a4f2d;
+    padding: 28px 20px;
+    text-align: center;
+}
+
+footer p {
+    color: #d4b896;
+    margin-left: 0;
+}
+
+img {
+    height: auto;
+}
